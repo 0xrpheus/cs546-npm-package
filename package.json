@@ -1,0 +1,20 @@
+{
+  "name": "cs546",
+  "version": "2.0.1",
+  "description": "A utility to modify package.json for CS546 students",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node postinstall.js"
+  },
+  "bin": {
+    "cs546-modify": "./cli.js"
+  },
+  "keywords": [
+    "cs546",
+    "utility",
+    "package.json"
+  ],
+  "author": "whybhav",
+  "license": "MIT"
+}
